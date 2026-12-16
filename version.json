@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "name": "SiteManager-Desktop-v1.10.0-win64-portable.zip",
-  "size": 145941353,
-  "sha256": "52f4abff3518892b358d885e102507ddb8e52a40e6688b8f9ab45b3a540926dc",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.10.0/SiteManager-Desktop-v1.10.0-win64-portable.zip",
-  "notes": "v1.10.0 — صفحة إعدادات كاملة (عدد الكروت في الصف، حجم الكارت، عناصر الكارت، فحص تلقائي، الثيم، ملف البيانات + نسخة احتياطية/استرجاع)، كروت أصغر بلوجو الموقع، شريط عنوان قابل للتعديل، وفتح تاب أسرع (view واحد شغال + شاشة تحميل فورية)."
+  "version": "1.10.1",
+  "name": "SiteManager-Desktop-v1.10.1-win64-portable.zip",
+  "size": 145942528,
+  "sha256": "f9729cc7e487d937361ab5280da15367c4362242cd061c2f5cc74350d2ad6422",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.10.1/SiteManager-Desktop-v1.10.1-win64-portable.zip",
+  "notes": "v1.10.1 — إصلاح ضياع الجلسة: تعليم «تذكرني» قبل الدخول عشان ووردبريس يكتب كوكي دائم ١٤ يوم (وحقل rememberme مخفي لصفحات الدخول المخصصة)، كتابة الكوكيز على القرص بعد الدخول وقبل قفل التطبيق، وعدم إعادة الدخول لو الجلسة شغالة أصلًا."
 }
