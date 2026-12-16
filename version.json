@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "name": "SiteManager-Desktop-v1.4.1-win64-portable.zip",
-  "size": 145804631,
-  "sha256": "306e3b2700ab566314b6d25bbad326408001beec25e63b35cd9751656468e14e",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.4.1/SiteManager-Desktop-v1.4.1-win64-portable.zip",
-  "notes": "v1.4.1 — تحديث ذاتي من قناة التحديثات، فحص إصدارات، تحقق sha256"
+  "version": "1.5.0",
+  "name": "SiteManager-Desktop-v1.5.0-win64-portable.zip",
+  "size": 145805832,
+  "sha256": "a0de74b52c2216618ee479014a03ebca43dfb3eba2012388352ba1aa515c8a61",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.5.0/SiteManager-Desktop-v1.5.0-win64-portable.zip",
+  "notes": "v1.5.0 — دعم المسارات المخصصة: الرابط بيتخزن ويتفتح بالحرف، حقل مسار تسجيل دخول اختياري، التحديثات بتتقرا من نفس المسار الفرعي."
 }
