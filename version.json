@@ -1,8 +1,8 @@
 {
   "version": "1.9.0",
   "name": "SiteManager-Desktop-v1.9.0-win64-portable.zip",
-  "size": 145929734,
-  "sha256": "fa6c74e1ac1355c85a7e42cf1bff0260ce8410cd07396b6659f00b20bb4d0023",
+  "size": 145929904,
+  "sha256": "1d86402cf22228a8d91073b10a92c29d400e97e7233c045770bf1761b3b7477f",
   "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.9.0/SiteManager-Desktop-v1.9.0-win64-portable.zip",
   "notes": "v1.9.0 — إصلاح الطرد للوجين: UA زي كروم، جلسة واحدة لكل موقع، دخول واحد، كشف الطرد وإعادة دخول تلقائية، وسجل تنقّل لكل موقع."
 }
