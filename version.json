@@ -1,8 +1,8 @@
 {
   "version": "1.8.1",
   "name": "SiteManager-Desktop-v1.8.1-win64-portable.zip",
-  "size": 145925653,
-  "sha256": "dea56760b8a4edd5b7d995af5c3c1e9774e659027029e6218ac67997743d1fd4",
+  "size": 145925815,
+  "sha256": "94f03d2826e9628fe08a9dd3729b97515e77d6a7352b2e3c27b418c60e2ea86b",
   "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.8.1/SiteManager-Desktop-v1.8.1-win64-portable.zip",
-  "notes": "v1.8.1 — فحص تحديث أقوى: raw ثم jsDelivr ثم GitHub API بكسر كاش، وشاشة بتوضح الحالي والأحدث والمصدر ووقت الفحص."
+  "notes": "v1.8.1 — فحص تحديث أقوى: raw ثم jsDelivr ثم GitHub API بكسر كاش وأعلى إصدار بينهم، وشاشة بتوضح الحالي والأحدث والمصدر ووقت الفحص."
 }
