@@ -1,8 +1,8 @@
 {
-  "version": "1.9.1",
-  "name": "SiteManager-Desktop-v1.9.1-win64-portable.zip",
-  "size": 145930689,
-  "sha256": "cf17527b2c5ec95f97d66171add7f2f2f6d6008b3e42d7e4682080dccbfc3bac",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.9.1/SiteManager-Desktop-v1.9.1-win64-portable.zip",
-  "notes": "v1.9.1 — إصلاح فحص البصمة: لو المانيفست اللي في الإيد قديم التطبيق بيقراه تاني ويعيد المحاولة بدل ما يفشل، ونشر القناة بقى بيتأكد من البصمة من الملف المرفوع نفسه."
+  "version": "1.10.0",
+  "name": "SiteManager-Desktop-v1.10.0-win64-portable.zip",
+  "size": 145941353,
+  "sha256": "52f4abff3518892b358d885e102507ddb8e52a40e6688b8f9ab45b3a540926dc",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.10.0/SiteManager-Desktop-v1.10.0-win64-portable.zip",
+  "notes": "v1.10.0 — صفحة إعدادات كاملة (عدد الكروت في الصف، حجم الكارت، عناصر الكارت، فحص تلقائي، الثيم، ملف البيانات + نسخة احتياطية/استرجاع)، كروت أصغر بلوجو الموقع، شريط عنوان قابل للتعديل، وفتح تاب أسرع (view واحد شغال + شاشة تحميل فورية)."
 }
