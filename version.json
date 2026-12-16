@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "name": "SiteManager-Desktop-v1.5.0-win64-portable.zip",
-  "size": 145805832,
-  "sha256": "a0de74b52c2216618ee479014a03ebca43dfb3eba2012388352ba1aa515c8a61",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.5.0/SiteManager-Desktop-v1.5.0-win64-portable.zip",
-  "notes": "v1.5.0 — دعم المسارات المخصصة: الرابط بيتخزن ويتفتح بالحرف، حقل مسار تسجيل دخول اختياري، التحديثات بتتقرا من نفس المسار الفرعي."
+  "version": "1.6.0",
+  "name": "SiteManager-Desktop-v1.6.0-win64-portable.zip",
+  "size": 145806928,
+  "sha256": "1762fcfa5936641ae46243271a739b447abf834a74b347f99df402664e50b3ad",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.6.0/SiteManager-Desktop-v1.6.0-win64-portable.zip",
+  "notes": "v1.6.0 — إصلاح المسار الفرعي: كل رابط = الدومين + مجلد الموقع + المسار النسبي، مسار الدخول بيتفتح تحت المجلد، التحديثات من نفس المجلد، ومعاينة للمسار النهائي."
 }
