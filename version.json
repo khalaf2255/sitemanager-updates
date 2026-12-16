@@ -1,8 +1,8 @@
 {
-  "version": "1.6.2",
-  "name": "SiteManager-Desktop-v1.6.2-win64-portable.zip",
-  "size": 145914991,
-  "sha256": "7a8eed0a85d6ae7b7db013537b0d84493e096b598a1e863474889f5afd4808aa",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.6.2/SiteManager-Desktop-v1.6.2-win64-portable.zip",
-  "notes": "v1.6.2 — قراءة الثيمات من صفحة التحديثات، تحديث الكور بيتأكد بإعادة القراءة، خانة النسخة نظيفة، واختصار على سطح المكتب."
+  "version": "1.7.0",
+  "name": "SiteManager-Desktop-v1.7.0-win64-portable.zip",
+  "size": 145921477,
+  "sha256": "fa76d28746e0fc9cf9f6d6be3052d9506ee95e6d2251736fbd58bcde22cbc39f",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.7.0/SiteManager-Desktop-v1.7.0-win64-portable.zip",
+  "notes": "v1.7.0 — تحديث الكل لكل المواقع مع تقرير، ونسخة احتياطية تلقائية قبل أي تحديث."
 }
