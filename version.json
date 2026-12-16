@@ -1,8 +1,8 @@
 {
-  "version": "1.8.0",
-  "name": "SiteManager-Desktop-v1.8.0-win64-portable.zip",
-  "size": 145924373,
-  "sha256": "910f3d081f27b123547517c3d88efda31c3435fbd154e685f14a6337f9226658",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.8.0/SiteManager-Desktop-v1.8.0-win64-portable.zip",
-  "notes": "v1.8.0 — شريط تنقل جوه التاب: رجوع/تقدّم/إعادة تحميل-إيقاف/الرئيسية + شريط عنوان + اختصارات كيبورد."
+  "version": "1.8.1",
+  "name": "SiteManager-Desktop-v1.8.1-win64-portable.zip",
+  "size": 145925653,
+  "sha256": "dea56760b8a4edd5b7d995af5c3c1e9774e659027029e6218ac67997743d1fd4",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.8.1/SiteManager-Desktop-v1.8.1-win64-portable.zip",
+  "notes": "v1.8.1 — فحص تحديث أقوى: raw ثم jsDelivr ثم GitHub API بكسر كاش، وشاشة بتوضح الحالي والأحدث والمصدر ووقت الفحص."
 }
