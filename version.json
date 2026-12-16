@@ -1,8 +1,8 @@
 {
-  "version": "1.6.1",
-  "name": "SiteManager-Desktop-v1.6.1-win64-portable.zip",
-  "size": 145807835,
-  "sha256": "f911869b5f4a760dd76596e5e9ec6a46487341e094dc1fe8d1090759b5e05c1a",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.6.1/SiteManager-Desktop-v1.6.1-win64-portable.zip",
-  "notes": "v1.6.1 — إصلاح قراءة تحديث الكور، مقارنة العدد مع فقاعة Updates، وإظهار الأقسام الأربعة بعدّاد لكل قسم."
+  "version": "1.6.2",
+  "name": "SiteManager-Desktop-v1.6.2-win64-portable.zip",
+  "size": 145914991,
+  "sha256": "7a8eed0a85d6ae7b7db013537b0d84493e096b598a1e863474889f5afd4808aa",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.6.2/SiteManager-Desktop-v1.6.2-win64-portable.zip",
+  "notes": "v1.6.2 — قراءة الثيمات من صفحة التحديثات، تحديث الكور بيتأكد بإعادة القراءة، خانة النسخة نظيفة، واختصار على سطح المكتب."
 }
