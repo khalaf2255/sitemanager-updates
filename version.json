@@ -1,8 +1,8 @@
 {
-  "version": "1.12.0",
-  "name": "SiteManager-Desktop-v1.12.0-win64-portable.zip",
-  "size": 145953473,
-  "sha256": "f659d14553504be56c6e94665e2551c40ee186a345314abb1be99b080781bc82",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.12.0/SiteManager-Desktop-v1.12.0-win64-portable.zip",
-  "notes": "v1.12.0 — نوع جديد للموقع: رسمي لعميل / مؤقت للتدريب، باختيار وقت الإضافة وتعديل بعدين. تبويبين فوق (رسمي/مؤقت) بعدّاد بيتفلتروا مع نوع الموقع والمجموعة والبحث. المواقع المؤقتة مستثناة من الفحص التلقائي والتحديث الجماعي افتراضيًا (خيار في الإعدادات)، وبادج التحديثات عندها هادي مش منبّه، وكارتها بإطار متقطع وشريط برتقالي."
+  "version": "1.13.0",
+  "name": "SiteManager-Desktop-v1.13.0-win64-portable.zip",
+  "size": 145955830,
+  "sha256": "51c407a8dee89cd1496cf8f8d05fc72f773f3e5d45a6d0506bf2c84c82c787ae",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.13.0/SiteManager-Desktop-v1.13.0-win64-portable.zip",
+  "notes": "v1.13.0 — فحص وتنزيل التحديث بيجربوا كل المصادر تلقائيًا: GitHub API الأول، بعدين jsDelivr، وraw آخر حل. أي خطأ شبكة (اتصال مقطوع/مهلة/DNS) بيتخطى للمصدر اللي بعده، ومهلة لكل محاولة. التنزيل نفسه بيجرب أكتر من مصدر (API ثم لينك الـrelease)، ولو كله فشل بيظهر زرار يفتح لينك التنزيل في المتصفح. التطبيق بيفتكر آخر مصدر نجح ويستخدمه الأول."
 }
