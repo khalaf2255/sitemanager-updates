@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
-  "name": "SiteManager-Desktop-v1.13.0-win64-portable.zip",
-  "size": 145955830,
-  "sha256": "51c407a8dee89cd1496cf8f8d05fc72f773f3e5d45a6d0506bf2c84c82c787ae",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.13.0/SiteManager-Desktop-v1.13.0-win64-portable.zip",
-  "notes": "v1.13.0 — فحص وتنزيل التحديث بيجربوا كل المصادر تلقائيًا: GitHub API الأول، بعدين jsDelivr، وraw آخر حل. أي خطأ شبكة (اتصال مقطوع/مهلة/DNS) بيتخطى للمصدر اللي بعده، ومهلة لكل محاولة. التنزيل نفسه بيجرب أكتر من مصدر (API ثم لينك الـrelease)، ولو كله فشل بيظهر زرار يفتح لينك التنزيل في المتصفح. التطبيق بيفتكر آخر مصدر نجح ويستخدمه الأول."
+  "version": "1.14.0",
+  "name": "SiteManager-Desktop-v1.14.0-win64-portable.zip",
+  "size": 145961069,
+  "sha256": "24a438c7e2fe383846912bcd1f11ca465ce3bbdb2a6697e0c4e5f3542373ec5d",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.14.0/SiteManager-Desktop-v1.14.0-win64-portable.zip",
+  "notes": "v1.14.0 — بحث جوه الصفحة (Ctrl+F) بعدّاد نتائج وأسهم تنقل وEsc، واختصارات كروم: Ctrl+T/W/Shift+T، Ctrl+Tab، Ctrl+R وCtrl+Shift+R، Ctrl+Shift+I، تكبير لكل موقع محفوظ (Ctrl+= / - / 0)، Alt+سهم، Ctrl+K بحث سريع، Ctrl+1..9 لفتح موقع، وزرار نسخ رابط الصفحة في شريط التاب."
 }
