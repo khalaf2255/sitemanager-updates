@@ -1,8 +1,8 @@
 {
-  "version": "1.10.1",
-  "name": "SiteManager-Desktop-v1.10.1-win64-portable.zip",
-  "size": 145942528,
-  "sha256": "f9729cc7e487d937361ab5280da15367c4362242cd061c2f5cc74350d2ad6422",
-  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.10.1/SiteManager-Desktop-v1.10.1-win64-portable.zip",
-  "notes": "v1.10.1 — إصلاح ضياع الجلسة: تعليم «تذكرني» قبل الدخول عشان ووردبريس يكتب كوكي دائم ١٤ يوم (وحقل rememberme مخفي لصفحات الدخول المخصصة)، كتابة الكوكيز على القرص بعد الدخول وقبل قفل التطبيق، وعدم إعادة الدخول لو الجلسة شغالة أصلًا."
+  "version": "1.11.0",
+  "name": "SiteManager-Desktop-v1.11.0-win64-portable.zip",
+  "size": 145950040,
+  "sha256": "0c1d08d3d6639c198bbbb8c1b0b0e5f340cf6da52eb8c842934c2a430469520d",
+  "url": "https://github.com/khalaf2255/sitemanager-updates/releases/download/v1.11.0/SiteManager-Desktop-v1.11.0-win64-portable.zip",
+  "notes": "v1.11.0 — نوع الموقع (ووردبريس / موقع عادي) عند الإضافة، دخول تلقائي للمواقع العادية من فورم الدخول اللي في الصفحة، إضافة بيانات الدخول بسرعة من الكارت أو من شريط التاب، تصنيفات (الكل/المفضلة/ووردبريس/مواقع عادية/مجموعاتك) مع بحث، وكروت بشكل جديد."
 }
